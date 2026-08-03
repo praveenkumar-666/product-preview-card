@@ -14,7 +14,7 @@ Users should be able to:
 * See hover and focus states for interactive elements (such as the "Add to Cart" button)
 
 ### Screenshot
-![Product Preview](product-preview-card-component-main/design/desktop-design.jpg)
+![Product Preview](product-preview-card/product-preview-card-component-main/design/desktop-design.jpg)
 ---
 
 ## My Process
