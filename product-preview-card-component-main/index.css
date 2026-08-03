@@ -1,0 +1,49 @@
+.attribution 
+{ font-size: 0.6875rem; 
+  text-align: center; 
+}
+.attribution a 
+{ 
+  color: hsl(228, 45%, 44%); 
+}
+
+.card{
+    display:flex;
+    margin : 0 auto;
+    font-family : 'Montserrat', sans-serif;
+    padding : 0px;
+    
+}
+.product-image img{
+    width : 100%;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+      
+}
+.product-info{
+    background : rgb(241, 239, 239);
+    width : 80%;
+    text-align : justify;
+    padding-left : 30px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    
+}
+button{
+    background : hsl(158, 36%, 37%);
+    color : white;
+    border : none;
+    padding : 15px;
+    width : 100%;
+    border-radius : 5px;
+    font-size : 1rem;
+}
+#og-price{
+    text-decoration : line-through;
+    color : hsl(228, 12%, 48%);
+}
+.price{
+    display : flex;
+    gap : 20px;
+    align-items : center;
+}
